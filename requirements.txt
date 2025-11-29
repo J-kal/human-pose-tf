@@ -1,0 +1,11 @@
+# TensorFlow Lightweight Human Pose Estimation
+# Core dependencies
+tensorflow>=2.10.0
+tensorflow-model-optimization>=0.7.0  # For Quantization-Aware Training (QAT)
+numpy>=1.21.0
+opencv-python>=4.5.0
+pycocotools>=2.0.4
+
+# Optional: For GPU support
+# tensorflow-gpu>=2.10.0
+
